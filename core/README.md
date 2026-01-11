@@ -1,4 +1,4 @@
-This folder contains the scripts for Oppia backend & frontend.
+This folder contains the scripts for the Oppia backend and frontend.
 
 - controllers: Backend controllers & tests for them.
 - domain: Services & classes for various data models used in Oppia codebase.
